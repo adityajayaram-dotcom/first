@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aditya Jayaram | Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #1a1a1a;
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+        }
+
+        nav {
+            background-color: #333;
+            text-align: center;
+        }
+
+        nav a {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            padding: 1rem;
+        }
+
+        nav a:hover {
+            background-color: #555;
+        }
+
+        section {
+            padding: 2rem 10%;
+        }
+
+        h2 {
+            margin-bottom: 1rem;
+            color: #222;
+        }
+
+        .projects,
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+        }
+
+        .project,
+        .skill {
+            background: white;
+            padding: 1rem;
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+            flex: 1 1 45%;
+        }
+
+        footer {
+            background-color: #1a1a1a;
+            color: white;
+            text-align: center;
+            padding: 1rem 0;
+            margin-top: 2rem;
+        }
+
+        @media (max-width: 768px) {
+
+            .projects,
+            .skills {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Aditya Jayaram</h1>
+        <p>Software Developer | Problem Solver | Tech Enthusiast</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            Hi, I'm Aditya Jayaram, a passionate software developer with a knack for building elegant and efficient
+            solutions. I love turning ideas into reality using code and enjoy working on both front-end and back-end
+            technologies.
+        </p>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="projects">
+            <div class="project">
+                <h3>Portfolio Website</h3>
+                <p>A responsive personal portfolio site to showcase my work and skills using HTML, CSS, and JavaScript.
+                </p>
+            </div>
+            <div class="project">
+                <h3>Task Manager App</h3>
+                <p>A full-stack to-do application using React, Node.js, and MongoDB to help users manage daily tasks.
+                </p>
+            </div>
+            <!-- Add more projects as needed -->
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills">
+            <div class="skill">
+                <strong>Languages:</strong> JavaScript, Python, Java, C++
+            </div>
+            <div class="skill">
+                <strong>Frameworks:</strong> React, Node.js, Express
+            </div>
+            <div class="skill">
+                <strong>Tools:</strong> Git, Docker, VS Code, Postman
+            </div>
+            <div class="skill">
+                <strong>Others:</strong> REST APIs, MongoDB, SQL, Firebase
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>You can reach me at: <strong>adityajayaram@example.com</strong></p>
+        <p>Connect on <a href="https://www.linkedin.com/in/adityajayaram" target="_blank">LinkedIn</a> or <a
+                href="https://github.com/adityajayaram" target="_blank">GitHub</a>.</p>
+    </section>
+
+    <footer>
+        <p>© 2025 Aditya Jayaram. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
